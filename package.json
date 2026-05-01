@@ -1,0 +1,15 @@
+{
+  "name": "pptx",
+  "version": "1.0.0",
+  "description": "A template for PPTX generation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Achmed Hibatillah",
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  },
+  "type": "module"
+}
